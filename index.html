@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The House — Portfolio</title>
+
+    <!-- Polices -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700;14..32,800&family=Orbitron:wght@600;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <!-- CSS partagé -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="portfolio-card">
+
+        <!-- BANNIÈRE -->
+        <div class="card-banner" style="background-image: url('assets/background.png');"></div>
+
+        <!-- En-tête -->
+        <div class="profile-head">
+            <div class="avatar-wrapper">
+                <div class="avatar" id="avatar">
+                    <img src="assets/avatar.png" alt="Logo The House" id="profileImg" />
+                </div>
+            </div>
+            <div class="profile-titles">
+                <div class="display-name">THE HOUSE</div>
+                <div class="handle">
+                    <i class="fas fa-at"></i> thehouseht
+                    <span class="badge"><i class="fas fa-check-circle"></i> 𝙾𝙵𝙵𝙸𝙲𝙸𝙰𝙻</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bio -->
+        <div class="bio" id="bioText">
+            <strong>Plis pase yon kominote, se yon fanmi. 🏠❤️</strong> <br>
+            <strong>Diskite, pataje, ri epi<span class="highlight">grandi ansanm.</span></strong> <br>
+            <strong><span class="highlight">Vin jwenn plas ou!</span></strong>
+        </div>
+
+        <!-- Action row -->
+        <div class="action-row">
+            <a href="https://chat.whatsapp.com/DPqz5rm0emrI3OvShWzjkE?s=cl&p=i&iam=2" class="btn-primary" id="followBtn">
+                <i class="fas fa-bolt"></i> REJWENN WHATSAPP
+            </a>
+        </div>
+
+        <!-- Pied de page -->
+        <div class="footer-note">𝙸𝚗 𝙳𝚎𝚘 𝙲𝚘𝚗𝚏𝚒𝚍𝚒𝚖𝚞𝚜.</div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast-msg" id="toast">
+        <i class="fas fa-bolt"></i> <span id="toastText">Action déclenchée</span>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
